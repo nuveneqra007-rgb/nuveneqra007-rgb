@@ -26,7 +26,7 @@
     <img src="https://img.shields.io/badge/⚔_SUPERN-050706?style=for-the-badge&logoColor=00FF66&color=121212&labelColor=050706" alt="SuperN"/>
   </a>
   &nbsp;
-  <a href="https://novaai-bay.vercel.app/" target="_blank">
+  <a href="https://nova-ai-xxk6.onrender.com/" target="_blank">
     <img src="https://img.shields.io/badge/✦_NOVA_AI-050706?style=for-the-badge&logoColor=00FF66&color=121212&labelColor=050706" alt="Nova AI"/>
   </a>
   &nbsp;
