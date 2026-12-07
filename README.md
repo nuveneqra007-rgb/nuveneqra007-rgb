@@ -30,7 +30,7 @@
     <img src="https://img.shields.io/badge/✦_NOVA_AI-050706?style=for-the-badge&logoColor=00FF66&color=121212&labelColor=050706" alt="Nova AI"/>
   </a>
   &nbsp;
-  <a href="https://sistema-de-farmacia.vercel.app/" target="_blank">
+  <a href="https://tufarmacia-01.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/✚_TU_FARMACIA-050706?style=for-the-badge&logoColor=00FF66&color=121212&labelColor=050706" alt="Tu Farmacia"/>
   </a>
   &nbsp;
