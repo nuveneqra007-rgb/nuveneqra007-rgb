@@ -26,8 +26,8 @@
     <img src="https://img.shields.io/badge/⚔_SUPERN-050706?style=for-the-badge&logoColor=00FF66&color=121212&labelColor=050706" alt="SuperN"/>
   </a>
   &nbsp;
-  <a href="https://nova-ai-xxk6.onrender.com/" target="_blank">
-    <img src="https://img.shields.io/badge/✦_NOVA_AI-050706?style=for-the-badge&logoColor=00FF66&color=121212&labelColor=050706" alt="Nova AI"/>
+  <a href="https://vekthorai.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/✦_VEKTHOR_AI-050706?style=for-the-badge&logoColor=00FF66&color=121212&labelColor=050706" alt="Vekthor AI"/>
   </a>
   &nbsp;
   <a href="https://tufarmacia-01.vercel.app/" target="_blank">
@@ -47,7 +47,7 @@
 
 ### Sobre mí
 
-Soy desarrollador Full-Stack y entusiasta de la ciberseguridad desde **República Dominicana**. Construyo aplicaciones web modernas, experiencias interactivas en 3D y herramientas enfocadas en seguridad defensiva y análisis de amenazas (**SecScanner**, **Nova AI**, **Portfolio 3D**).
+Soy desarrollador Full-Stack y entusiasta de la ciberseguridad desde **República Dominicana**. Construyo aplicaciones web modernas, experiencias interactivas en 3D y herramientas enfocadas en seguridad defensiva y análisis de amenazas (**SecScanner**, **Vekthor AI**, **Portfolio 3D**).
 
 > *"Transformando código en experiencias visuales fluidas de alto rendimiento y arquitecturas web seguras y resilientes."*
 
