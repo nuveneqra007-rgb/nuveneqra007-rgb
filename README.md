@@ -51,17 +51,6 @@ Soy desarrollador Full-Stack y entusiasta de la ciberseguridad desde **Repúblic
 
 > *"Transformando código en experiencias visuales fluidas de alto rendimiento y arquitecturas web seguras y resilientes."*
 
-<br/>
-
-### Proyectos Destacados
-
-| Proyecto | Qué resuelve | Stack principal | Demo |
-| :--- | :--- | :--- | :---: |
-| **TuFarmacia** | Sistema integral de gestión farmacéutica, inventario y ventas en tiempo real | `React` · `TypeScript` · `Supabase` · `Tailwind` | [Abrir ↗](https://tufarmacia-01.vercel.app/) |
-| **SecScanner** | Analizador web de amenazas para URLs, IPs, hashes y APKs con reporte de riesgo | `Next.js 16` · `TypeScript` · `Tailwind` · `AppSec` | [Abrir ↗](https://secscanner.dpdns.org/) |
-| **Vekthor AI** | Chat de IA multiproveedor de baja latencia con interfaz minimalista | `React` · `TypeScript` · `FastAPI` · `AI APIs` | [Abrir ↗](https://vekthorai.vercel.app/) |
-| **SuperN** | Juego de acción 2D multiplataforma (PC y móvil) con 15 bots animados en Rigby2D y 53 armas | `React` · `TypeScript` · `Canvas 2D` · `Rigby2D` | [Abrir ↗](https://supern01.vercel.app/) |
-
 <div align="center">
   <img src="assets/divider_scanner.svg" width="100%" alt="Cyber Data Scanner Divider" />
 </div>
@@ -83,9 +72,10 @@ Soy desarrollador Full-Stack y entusiasta de la ciberseguridad desde **Repúblic
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,bash,linux&theme=dark" alt="Python, Bash, Linux" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/wireshark.png" height="44" alt="Wireshark" title="Wireshark" />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/OWASP-05080A?style=for-the-badge&logo=owasp&logoColor=2DD4BF" height="40" alt="OWASP" title="OWASP Top 10" />
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/wireshark.png" height="46" alt="Wireshark" title="Wireshark" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/OWASP_TOP_10-05080A?style=for-the-badge&logo=owasp&logoColor=2DD4BF&color=0F171E" height="28" alt="OWASP" title="OWASP Top 10" />
 </p>
 
 <br/>
@@ -94,11 +84,12 @@ Soy desarrollador Full-Stack y entusiasta de la ciberseguridad desde **Repúblic
 <p align="center">
   <img src="https://skillicons.dev/icons?i=threejs,blender&theme=dark" alt="Three.js, Blender" />
   <img width="12" />
-  <img src="https://img.shields.io/badge/GSAP-05080A?style=for-the-badge&logo=greensock&logoColor=2DD4BF" height="40" alt="GSAP" title="GSAP Animations" />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/RIGBY2D-05080A?style=for-the-badge&logoColor=2DD4BF&color=0F171E" height="40" alt="Rigby2D" title="Rigby2D Skeletal Animation" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opengl/opengl-original.svg" height="40" alt="WebGL" title="WebGL Shaders" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opengl/opengl-original.svg" height="46" alt="WebGL" title="WebGL Shaders" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/GSAP-05080A?style=for-the-badge&logo=greensock&logoColor=2DD4BF&color=0F171E" height="28" alt="GSAP" title="GSAP Animations" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/RIGBY2D-05080A?style=for-the-badge&logoColor=2DD4BF&color=0F171E" height="28" alt="Rigby2D" title="Rigby2D Skeletal Animation" />
 </p>
 
 <br/>
