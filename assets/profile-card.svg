@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="216" viewBox="0 0 960 216" fill="none">
+  <text x="2" y="18" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" letter-spacing="1.2">
+    <tspan fill="#7d8ea0">01</tspan>
+    <tspan fill="#2dd4bf"> // PERFIL &amp; ARQUITECTURA</tspan>
+  </text>
+  <rect x="0.5" y="30.5" width="959" height="185" rx="10" fill="#0d131a" stroke="#1d2f36" stroke-width="1"/>
+  <text x="26" y="62" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" fill="#c9d6e2">
+    Desarrollador Full-Stack en República Dominicana enfocado en ingeniería de interfaz, experiencias WebGL/3D a 60 FPS y
+  </text>
+  <text x="26" y="83" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" fill="#c9d6e2">
+    seguridad defensiva (AppSec). Construyo sistemas web cuidando tanto la dirección visual como la arquitectura de datos.
+  </text>
+
+  <line x1="26" y1="102" x2="934" y2="102" stroke="#18262e" stroke-width="1"/>
+
+  <text x="26" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">
+    <tspan fill="#2dd4bf" font-weight="700">// FRONTEND &amp; 3D:     </tspan>
+    <tspan fill="#b8c7d6" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="13">Interfaces editoriales, Next.js 16, Three.js / WebGL, GSAP y animación 2D/3D (Blender, Rigby2D).</tspan>
+  </text>
+  <text x="26" y="158" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">
+    <tspan fill="#2dd4bf" font-weight="700">// BACKEND &amp; DATOS:   </tspan>
+    <tspan fill="#b8c7d6" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="13">APIs escalables en Node.js &amp; FastAPI, modelado SQL/PostgreSQL, Supabase y flujos de IA multiproveedor.</tspan>
+  </text>
+  <text x="26" y="188" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">
+    <tspan fill="#2dd4bf" font-weight="700">// SEGURIDAD &amp; SIST.: </tspan>
+    <tspan fill="#b8c7d6" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="13">Análisis de amenazas (SecScanner), endurecimiento OWASP, Linux, Docker y despliegue optimizado en Vercel.</tspan>
+  </text>
+</svg>
