@@ -114,10 +114,14 @@ Soy desarrollador Full-Stack y entusiasta de la ciberseguridad desde **Repúblic
   <img src="assets/divider_scanner.svg" width="100%" alt="Cyber Data Scanner Divider" />
 </div>
 
-<!-- ── ACTIVIDAD: SNAKE CONTRIBUTION GRID ── -->
+<!-- ── ACTIVIDAD: SNAKE CONTRIBUTION GRID (REAL AUTOMÁTICO) ── -->
 <div align="center">
 
-<img src="assets/snake.svg" width="100%" alt="Cyber-Snake Contribution Animation" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nuveneqra007-rgb/nuveneqra007-rgb/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nuveneqra007-rgb/nuveneqra007-rgb/output/github-snake-dark.svg" />
+  <img alt="nuveneqra007-rgb Contribution Snake" src="https://raw.githubusercontent.com/nuveneqra007-rgb/nuveneqra007-rgb/output/github-snake-dark.svg" width="100%" />
+</picture>
 
 </div>
 
