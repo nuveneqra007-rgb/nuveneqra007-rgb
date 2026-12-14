@@ -63,79 +63,45 @@ Soy desarrollador Full-Stack y entusiasta de la ciberseguridad desde **Repúblic
 
 #### ⚡ Frontend & UI Architecture
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="38" alt="TypeScript" title="TypeScript" />
-  <img width="16" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="38" alt="JavaScript" title="JavaScript" />
-  <img width="16" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="38" alt="React" title="React 19" />
-  <img width="16" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="38" alt="Next.js" title="Next.js 16" />
-  <img width="16" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="38" alt="Tailwind CSS" title="Tailwind CSS" />
-  <img width="16" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" height="38" alt="Vite" title="Vite" />
-  <img width="16" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="38" alt="HTML5" title="HTML5" />
-  <img width="16" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="38" alt="CSS3" title="CSS3" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,vite,html,css&theme=dark" alt="TypeScript, JavaScript, React 19, Next.js 16, Tailwind CSS, Vite, HTML5, CSS3" />
 </p>
 
 <br/>
 
 #### 🛡️ Cybersecurity & Forensics
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="38" alt="Python" title="Python (Automation & Security)" />
-  <img width="16" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="38" alt="Bash" title="Bash Scripting" />
-  <img width="16" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="38" alt="Linux" title="Linux (Debian / Kali / Ubuntu)" />
-  <img width="16" />
-  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/wireshark.png" height="38" alt="Wireshark" title="Wireshark" />
-  <img width="16" />
-  <img src="https://img.shields.io/badge/OWASP-05080A?style=for-the-badge&logo=owasp&logoColor=2DD4BF" height="38" alt="OWASP" title="OWASP Top 10" />
+  <img src="https://skillicons.dev/icons?i=python,bash,linux&theme=dark" alt="Python, Bash, Linux" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/wireshark.png" height="44" alt="Wireshark" title="Wireshark" />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/OWASP-05080A?style=for-the-badge&logo=owasp&logoColor=2DD4BF" height="40" alt="OWASP" title="OWASP Top 10" />
 </p>
 
 <br/>
 
 #### 🌌 3D, Motion & Game Animation
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/threejs/threejs-original.svg" height="38" alt="Three.js" title="Three.js" />
-  <img width="16" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg" height="38" alt="Blender" title="Blender (3D & Mixamo Baking)" />
-  <img width="16" />
-  <img src="https://img.shields.io/badge/GSAP-05080A?style=for-the-badge&logo=greensock&logoColor=2DD4BF" height="38" alt="GSAP" title="GSAP Animations" />
-  <img width="16" />
-  <img src="https://img.shields.io/badge/RIGBY2D-05080A?style=for-the-badge&logoColor=2DD4BF&color=0F171E" height="38" alt="Rigby2D" title="Rigby2D Skeletal Animation" />
-  <img width="16" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opengl/opengl-original.svg" height="38" alt="WebGL" title="WebGL Shaders" />
+  <img src="https://skillicons.dev/icons?i=threejs,blender&theme=dark" alt="Three.js, Blender" />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/GSAP-05080A?style=for-the-badge&logo=greensock&logoColor=2DD4BF" height="40" alt="GSAP" title="GSAP Animations" />
+  <img width="12" />
+  <img src="https://img.shields.io/badge/RIGBY2D-05080A?style=for-the-badge&logoColor=2DD4BF&color=0F171E" height="40" alt="Rigby2D" title="Rigby2D Skeletal Animation" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opengl/opengl-original.svg" height="40" alt="WebGL" title="WebGL Shaders" />
 </p>
 
 <br/>
 
 #### ⚙️ Backend & Systems
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="38" alt="Node.js" title="Node.js" />
-  <img width="16" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="38" alt="FastAPI" title="FastAPI" />
-  <img width="16" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="38" alt="PostgreSQL" title="PostgreSQL" />
-  <img width="16" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" height="38" alt="Supabase" title="Supabase" />
+  <img src="https://skillicons.dev/icons?i=nodejs,fastapi,postgres,supabase&theme=dark" alt="Node.js, FastAPI, PostgreSQL, Supabase" />
 </p>
 
 <br/>
 
 #### 🛠️ DevSecOps & Tools
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="38" alt="Git" title="Git" />
-  <img width="16" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="38" alt="GitHub" title="GitHub" />
-  <img width="16" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="38" alt="Docker" title="Docker" />
-  <img width="16" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" height="38" alt="Vercel" title="Vercel" />
-  <img width="16" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="38" alt="VS Code" title="VS Code" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vercel,vscode&theme=dark" alt="Git, GitHub, Docker, Vercel, VS Code" />
 </p>
 
 </div>
