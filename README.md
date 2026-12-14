@@ -51,6 +51,17 @@ Soy desarrollador Full-Stack y entusiasta de la ciberseguridad desde **Repúblic
 
 > *"Transformando código en experiencias visuales fluidas de alto rendimiento y arquitecturas web seguras y resilientes."*
 
+<br/>
+
+### Proyectos Destacados
+
+| Proyecto | Qué resuelve | Stack principal | Demo |
+| :--- | :--- | :--- | :---: |
+| **TuFarmacia** | Sistema integral de gestión farmacéutica, inventario y ventas en tiempo real | `React` · `TypeScript` · `Supabase` · `Tailwind` | [Abrir ↗](https://tufarmacia-01.vercel.app/) |
+| **SecScanner** | Analizador web de amenazas para URLs, IPs, hashes y APKs con reporte de riesgo | `Next.js 16` · `TypeScript` · `Tailwind` · `AppSec` | [Abrir ↗](https://secscanner.dpdns.org/) |
+| **Vekthor AI** | Chat de IA multiproveedor de baja latencia con interfaz minimalista | `React` · `TypeScript` · `FastAPI` · `AI APIs` | [Abrir ↗](https://vekthorai.vercel.app/) |
+| **SuperN** | Juego de acción 2D multiplataforma (PC y móvil) con 15 bots animados en Rigby2D y 53 armas | `React` · `TypeScript` · `Canvas 2D` · `Rigby2D` | [Abrir ↗](https://supern01.vercel.app/) |
+
 <div align="center">
   <img src="assets/divider_scanner.svg" width="100%" alt="Cyber Data Scanner Divider" />
 </div>
