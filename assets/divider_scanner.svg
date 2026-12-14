@@ -2,22 +2,22 @@
   <defs>
     <!-- Smooth horizontal fade for the core thin line -->
     <linearGradient id="coreLineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#2ea043" stop-opacity="0"/>
-      <stop offset="15%" stop-color="#2ea043" stop-opacity="0.18"/>
-      <stop offset="35%" stop-color="#3fb950" stop-opacity="0.72"/>
-      <stop offset="50%" stop-color="#9EFFBF" stop-opacity="0.98"/>
-      <stop offset="65%" stop-color="#3fb950" stop-opacity="0.72"/>
-      <stop offset="85%" stop-color="#2ea043" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#2ea043" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#2ea091" stop-opacity="0"/>
+      <stop offset="15%" stop-color="#2ea091" stop-opacity="0.18"/>
+      <stop offset="35%" stop-color="#3fb9a9" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#acf1e8" stop-opacity="0.98"/>
+      <stop offset="65%" stop-color="#3fb9a9" stop-opacity="0.72"/>
+      <stop offset="85%" stop-color="#2ea091" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#2ea091" stop-opacity="0"/>
     </linearGradient>
 
     <!-- Soft emerald aura gradient -->
     <linearGradient id="auraLineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00FF66" stop-opacity="0"/>
-      <stop offset="20%" stop-color="#2ea043" stop-opacity="0.14"/>
-      <stop offset="50%" stop-color="#3fb950" stop-opacity="0.52"/>
-      <stop offset="80%" stop-color="#2ea043" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#00FF66" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#24dbc3" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#2ea091" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#3fb9a9" stop-opacity="0.52"/>
+      <stop offset="80%" stop-color="#2ea091" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#24dbc3" stop-opacity="0"/>
     </linearGradient>
 
     <!-- Subtle vertical & horizontal aura blur -->
