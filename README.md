@@ -14,7 +14,7 @@
 
 <!-- ── ACCESOS RÁPIDOS STEALTH + CYBER NOIR TEAL ── -->
 <p align="center">
-  <a href="https://portafolio-3d-alexander.vercel.app/" target="_blank">
+  <a href="https://alexanderlopez.devs.surf/" target="_blank">
     <img src="https://img.shields.io/badge/◈_PORTFOLIO_3D-05080A?style=for-the-badge&logoColor=2DD4BF&color=0F171E&labelColor=05080A" alt="Portfolio 3D"/>
   </a>
   &nbsp;
@@ -22,19 +22,19 @@
     <img src="https://img.shields.io/badge/⟁_SECSCANNER_LIVE-05080A?style=for-the-badge&logoColor=2DD4BF&color=0F171E&labelColor=05080A" alt="SecScanner"/>
   </a>
   &nbsp;
-  <a href="https://supern01.vercel.app/" target="_blank">
+  <a href="https://supern.devs.surf/" target="_blank">
     <img src="https://img.shields.io/badge/⚔_SUPERN-05080A?style=for-the-badge&logoColor=2DD4BF&color=0F171E&labelColor=05080A" alt="SuperN"/>
   </a>
   &nbsp;
-  <a href="https://vekthorai.vercel.app/" target="_blank">
+  <a href="https://vekthor.devs.surf/" target="_blank">
     <img src="https://img.shields.io/badge/✦_VEKTHOR_AI-05080A?style=for-the-badge&logoColor=2DD4BF&color=0F171E&labelColor=05080A" alt="Vekthor AI"/>
   </a>
   &nbsp;
-  <a href="https://tufarmacia-01.vercel.app/" target="_blank">
+  <a href="https://tufarmacia.devs.surf/" target="_blank">
     <img src="https://img.shields.io/badge/✚_TU_FARMACIA-05080A?style=for-the-badge&logoColor=2DD4BF&color=0F171E&labelColor=05080A" alt="Tu Farmacia"/>
   </a>
   &nbsp;
-  <a href="https://portafolio-3d-alexander.vercel.app/#contact" target="_blank">
+  <a href="https://alexanderlopez.devs.surf/#contact" target="_blank">
     <img src="https://img.shields.io/badge/⌘_CONTACTO-05080A?style=for-the-badge&logoColor=2DD4BF&color=0F171E&labelColor=05080A" alt="Contacto"/>
   </a>
 </p>
