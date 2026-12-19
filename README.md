@@ -38,7 +38,7 @@
 
 <!-- ── SEPARADOR ANIMADO PAC-MAN COMPACTO (extra_2) ── -->
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="520" alt="Animated Pac-Man Divider" />
+  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%" alt="Animated Pac-Man Divider" />
 </div>
 
 ### Sobre mí
