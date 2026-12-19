@@ -1,13 +1,8 @@
 <div align="center">
 
-<!-- ── HERO MINIMALISTA: ALEXANDER + DEV PROGRAMANDO EN PC ── -->
-<img src="assets/hero_minimal.svg" width="100%" alt="Alexander López — Full-Stack Developer & AppSec" />
-
-<br/>
-
-<!-- ── ANIMACIÓN DE ESCRITURA TYPING SVG (CARACTERES ESPECIALES) ── -->
-<a href="https://github.com/nuveneqra007-rgb">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=2DD4BF&center=true&vCenter=true&width=720&height=46&lines=%E2%9D%AF%20Alexander%20%2F%2F%20nuveneqra007;%E2%97%88%20Full-Stack%20Developer%20%C2%B7%20Creative%20Coder;%E2%9F%81%20Cybersecurity%20%26%20Threat%20Analyst;%E2%8C%98%203D%20Web%20Experiences%20%C2%B7%20Three.js%20%2B%20React;%E2%8C%96%20AppSec%20%C2%B7%20Offensive%20%26%20Defensive" alt="Typing SVG" />
+<!-- ── HERO PIXEL-ART 2D PERSONALIZADO (AVATAR + WORKSTATION DE ALEXANDER) ── -->
+<a href="https://alexanderlopez.devs.surf/" target="_blank">
+  <img src="assets/hero_alexander_pixel.gif" width="100%" alt="Alexander López — Full-Stack Web Developer & AppSec" />
 </a>
 
 <br/>
