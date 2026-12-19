@@ -36,14 +36,14 @@
 
 </div>
 
-<!-- ── SEPARADOR ANIMADO PAC-MAN (extra_2) ── -->
+<!-- ── SEPARADOR ANIMADO PAC-MAN COMPACTO (extra_2) ── -->
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%" alt="Animated Pac-Man Divider" />
+  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="520" alt="Animated Pac-Man Divider" />
 </div>
 
 ### Sobre mí
 
-<img align="right" src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/80728820-e06b-4f96-9c9e-9df46f0cc0a5" width="230" alt="Workstation Coding Visual" />
+<img align="right" src="https://user-images.githubusercontent.com/74038190/213911110-aedbef38-a29f-4b6b-a65c-11608b4f75a5.gif" width="115" alt="Campfire" />
 
 Soy **Desarrollador Full-Stack Web** y entusiasta de la ciberseguridad desde **República Dominicana**. Construyo aplicaciones web modernas, experiencias interactivas en 3D y herramientas enfocadas en seguridad defensiva y análisis de amenazas (**TuFarmacia**, **SecScanner**, **Vekthor AI**, **SuperN**, **Portfolio 3D**).
 
@@ -143,7 +143,7 @@ Soy **Desarrollador Full-Stack Web** y entusiasta de la ciberseguridad desde **R
 
 <br/>
 
-<!-- ── REDES CLICABLES ANIMADAS + CIERRE FOGATA (extra_3) ── -->
+<!-- ── REDES CLICABLES ANIMADAS ── -->
 <div align="center">
 
 <p align="center">
@@ -163,8 +163,6 @@ Soy **Desarrollador Full-Stack Web** y entusiasta de la ciberseguridad desde **R
     <img src="https://user-images.githubusercontent.com/74038190/216122065-2f028bae-25d6-4a3c-bc9f-175394ed5011.png" width="38" alt="Gmail" title="Gmail" />
   </a>
 </p>
-
-<img src="https://user-images.githubusercontent.com/74038190/213911110-aedbef38-a29f-4b6b-a65c-11608b4f75a5.gif" width="44" alt="Campfire" />
 
 <p align="center">
   <sub style="color: #666666; font-family: monospace;">Design & Architecture · Alexander López · Full-Stack Web & AppSec</sub>
