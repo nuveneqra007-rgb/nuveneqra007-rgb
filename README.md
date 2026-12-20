@@ -2,7 +2,7 @@
 
 <!-- ── HERO PIXEL-ART 2D PERSONALIZADO (AVATAR + WORKSTATION DE ALEXANDER) ── -->
 <a href="https://alexanderlopez.devs.surf/" target="_blank">
-  <img src="assets/hero_alexander_3d_v2.gif" width="100%" alt="Alexander López — Full-Stack Web Developer & AppSec" />
+  <img src="assets/hero_alexander_2d_story.gif" width="100%" alt="Alexander López — Full-Stack Web Developer & AppSec" />
 </a>
 
 <br/>
