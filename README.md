@@ -42,7 +42,7 @@
 
 ### Sobre mí
 
-<img align="right" src="assets/campfire_alexander.gif" width="145" alt="Fogata Pixel-Art — Alexander López" />
+<img align="right" src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="135" alt="Animated Cyan Code Brackets" />
 
 Soy **Desarrollador Full-Stack Web** y entusiasta de la ciberseguridad desde **República Dominicana**. Construyo aplicaciones web modernas, experiencias interactivas en 3D y herramientas enfocadas en seguridad defensiva y análisis de amenazas (**TuFarmacia**, **SecScanner**, **Vekthor AI**, **SuperN**, **Portfolio 3D**).
 
