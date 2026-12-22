@@ -44,20 +44,6 @@
   <img src="assets/divider_scanner.svg" width="100%" alt="Cyber Data Scanner Divider" />
 </div>
 
-### Sobre mí
-
-<img align="right" src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="135" alt="Animated Cyan Code Brackets" />
-
-Soy **Desarrollador Full-Stack Web** y entusiasta de la ciberseguridad desde **República Dominicana**. Construyo aplicaciones web modernas, experiencias interactivas en 3D y herramientas enfocadas en seguridad defensiva y análisis de amenazas (**TuFarmacia**, **SecScanner**, **Vekthor AI**, **SuperN**, **Portfolio 3D**).
-
-> *"Transformando código en experiencias visuales fluidas de alto rendimiento y arquitecturas web seguras y resilientes."*
-
-<br clear="both"/>
-
-<div align="center">
-  <img src="assets/divider_scanner.svg" width="100%" alt="Cyber Data Scanner Divider" />
-</div>
-
 ### Tech Stack &nbsp;<img src="https://user-images.githubusercontent.com/74038190/212747107-5b654ba5-31c6-4366-b42b-51b822e9bc52.gif" width="54" alt="Pixel Accent" />
 
 <div align="center">
