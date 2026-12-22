@@ -1,8 +1,12 @@
 <div align="center">
 
-<!-- ── HERO PIXEL-ART 2D PERSONALIZADO (AVATAR + WORKSTATION DE ALEXANDER) ── -->
+<!-- ── HERO TERMINAL NEOFETCH + ESCULTURA ASCII OCTOCAT (DARK / LIGHT SVG) ── -->
 <a href="https://alexanderlopez.devs.surf/" target="_blank">
-  <img src="assets/hero_alexander_final.gif" width="100%" alt="Alexander López — Full-Stack Web Developer & AppSec" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/profile_dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/profile_light.svg" />
+    <img src="assets/profile_dark.svg" width="100%" alt="Alexander López — Full-Stack Web Developer Terminal" />
+  </picture>
 </a>
 
 <br/>
